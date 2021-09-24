@@ -1,7 +1,8 @@
 \
-All pdf reports will be placed in ```toolkit/media/toolkit/reports/``` in your local machine. 
-these gifs are sample how to do that, and you can try other features yourself.
-\
+All pdf reports will be placed in ```toolkit/media/toolkit/reports/``` in your local machine. \
+these gifs are sample to how to do that, and you can try other features yourself.
+
+
 - ### Fullscan
 
 ![demo](https://github.com/signorrayan/RedTeam_toolkit/blob/master/Demo/fullscan.gif)
