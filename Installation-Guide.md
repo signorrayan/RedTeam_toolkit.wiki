@@ -1,5 +1,6 @@
 ## :blue_book: Installation Guide
-Currently only tested on Debian/Ubuntu. If you have tested in any other distribution and all the tools run smoothly, to add the distribution to this guide, please refer to the contributing section.
+Currently only tested on Debian/Ubuntu. If you have tested in any other distribution and all the tools run smoothly, to add the distribution to this guide,\
+please refer to the [contributing section](https://github.com/signorrayan/RedTeam_toolkit#trident-contributing).
 ### Ubuntu/Debian
 - #### Install Required packages:
 ```bash
