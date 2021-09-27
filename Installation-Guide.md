@@ -8,6 +8,8 @@ $ sudo add-apt-repository ppa:longsleep/golang-backports
 $ sudo apt update && sudo apt install python3-pip python3-venv python3-django golang-go postgresql postgresql-contrib nmap git openvpn freerdp2-x11 tigervnc-viewer 
 $ go install github.com/hakluke/hakrawler@latest
 $ git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
+$ cp /home/$(whoami)/go/bin/hakrawler ./toolkit/scripts
+
 ```
 - #### Set-up Postgresql DB for django:
 (set-up your password or you can set-up your new user & role):
