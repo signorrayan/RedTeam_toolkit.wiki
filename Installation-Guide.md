@@ -6,7 +6,6 @@ please refer to the [contributing section](https://github.com/signorrayan/RedTea
 ```bash
 $ sudo add-apt-repository ppa:longsleep/golang-backports
 $ sudo apt update && sudo apt install python3-pip python3-venv python3-django golang-go postgresql postgresql-contrib nmap git openvpn freerdp2-x11 tigervnc-viewer 
-$ wget https://github.com/RustScan/RustScan/releases/download/2.0.1/rustscan_2.0.1_amd64.deb && sudo apt install ./rustscan_2.0.1_amd64.deb
 $ git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
 ```
 - #### Set-up Postgresql DB for django:
