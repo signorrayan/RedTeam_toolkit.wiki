@@ -22,7 +22,7 @@ $ sudo -u postgres psql
 
 
 postgres=# CREATE DATABASE redteam_toolkit_db;
-postgres=# CREATE ROLE redteamuser with SUPERUSER CREATEDB LOGIN ENCRYPTED PASSWORD '147r258r'; -- we use this password in django settings.py
+postgres=# CREATE ROLE redteamuser with SUPERUSER CREATEDB LOGIN ENCRYPTED PASSWORD '147r258r'; -- we use this password in django settings.py, if you want to use another password, change the password in the settings.py too, both should be the same. 
 postgres=# GRANT ALL PRIVILEGES ON DATABASE redteam_toolkit_db TO redteamuser;
 postgres=# ALTER DATABASE redteam_toolkit_db OWNER TO redteamuser;
 postgres=# \q
