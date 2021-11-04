@@ -40,7 +40,7 @@ RedTeam_toolkit/
 ```
 
 ```python
-# .env
+# .env file content:
 
 SECRET_KEY = 'Your Secret Key'
 ```
