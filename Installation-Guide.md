@@ -20,6 +20,7 @@ login and create a new user and the database:
 ```postgresql
 $ sudo -u postgres psql
 
+
 postgres=# CREATE DATABASE redteam_toolkit_db;
 postgres=# CREATE ROLE redteamuser with SUPERUSER CREATEDB LOGIN ENCRYPTED PASSWORD '147r258r'; -- we use this password in django settings.py
 postgres=# GRANT ALL PRIVILEGES ON DATABASE redteam_toolkit_db TO redteamuser;
