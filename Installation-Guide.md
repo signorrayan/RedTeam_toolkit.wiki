@@ -11,6 +11,9 @@ $ go install github.com/hakluke/hakrawler@latest
 $ cp /home/$(whoami)/go/bin/hakrawler ./toolkit/scripts/webapp/
 
 ```
+
+***
+
 - #### Set-up Postgresql DB for django:
 (set-up your password or you can set-up your new user & role):
 ```bash
@@ -27,7 +30,7 @@ postgres=# GRANT ALL PRIVILEGES ON DATABASE redteam_toolkit_db TO redteamuser;
 postgres=# ALTER DATABASE redteam_toolkit_db OWNER TO redteamuser;
 postgres=# \q
 ```
-
+****
 - put your ``` SECRET_KEY ``` in a new file ```.env ``` (you can generate the key in the online sources, search: Django Secret Key Generator)
 . Here is where to create the file:
 ```
@@ -44,7 +47,7 @@ RedTeam_toolkit/
 
 SECRET_KEY = 'Your Secret Key'
 ```
-
+****
 - #### active venv and Install the python packages:
 
 ```
@@ -52,7 +55,7 @@ $ python3 -m venv venv
 $ source venv/bin/activate
 $ pip3 install -r requirements.txt
 ```
-
+***
 - #### Database migration:
 ```
 python manage.py makemigrations
@@ -78,3 +81,11 @@ Enter your superuser information and in the management page, you can add a new u
 
 login and start using that.\
 if you have any question about the Installation, ask me in the issues section.
+
+
+***
+
+#### Additional Information about SSH dictionary attack and RDP bruteforce Modules for RedTeam specialist
+The username and password word list that considered for these two methods are just a sample of 100 usernames and passwords. \
+You can overwrite these two files (the file name should be exactly `username.txt` and `password.txt`) with your desired wordlist, without limitation).
+these files are placed in: `toolkit/scripts/wordlist`
