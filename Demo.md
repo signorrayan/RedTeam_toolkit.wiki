@@ -11,6 +11,9 @@ these gifs are sample to how to do that, and you can try other features yourself
 
 ![demo](https://github.com/signorrayan/RedTeam_toolkit/blob/master/Demo/rdp-bruteforce.gif)
 
+- ### HTTP VerbTampering
+
+![demo](https://github.com/signorrayan/RedTeam_toolkit/blob/master/Demo/http-verb-tampering.gif)
 
 - ### CVE Description
 
