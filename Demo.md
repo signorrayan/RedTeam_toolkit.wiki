@@ -19,4 +19,4 @@ these gifs are sample to how to do that, and you can try other features yourself
 
 - ### CVE Description
 
-![demo](https://github.com/signorrayan/RedTeam_toolkit/blob/master/Demo/cve_description.png)
+![demo](https://github.com/signorrayan/RedTeam_toolkit/blob/master/Demo/cve_description.gif)
