@@ -52,7 +52,13 @@ RedTeam_toolkit/
 ```python
 # .env file content:
 
-SECRET_KEY = 'Your Secret Key'
+SECRET_KEY='Your Secret Key'
+SQL_HOST=localhost
+ALLOWED_HOSTS=localhost,127.0.0.1
+SQL_DATABASE=redteam_toolkit_db
+SQL_USER=redteamuser
+SQL_PASSWORD=147r258r
+DATABASE=postgres
 ```
 ****
 - #### active venv and Install the python packages:
