@@ -1,7 +1,14 @@
+You have two options to run this web application.
+### 1. Run Dockerized version of the Web-App (easy to use):
+```bash
+git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
+docker-compose -f docker-compose.yml up -d --build && docker-compose -f docker-compose.yml exec webapp python manage.py createsuperuser
+# Create your local user and webapp will be available on --------> 127.0.0.1:4334
+```
 
+### 2. Manual Configuration on Ubuntu/Debian (from scratch)
 Currently only tested on Debian/Ubuntu. If you have tested in any other distribution and all the tools run smoothly, to add the distribution to this guide,\
 please refer to the [contributing section](https://github.com/signorrayan/RedTeam_toolkit#trident-contributing).
-### Ubuntu/Debian
 - #### Install Required packages:
 ```bash
 $ sudo add-apt-repository ppa:longsleep/golang-backports
