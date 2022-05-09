@@ -1,8 +1,8 @@
 You have two options to run this web application.
 ### 1. Run Dockerized version of the Web-App (easy to use):
 ```bash
-git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
-docker-compose -f docker-compose.yml up -d --build && docker-compose -f docker-compose.yml exec webapp python manage.py createsuperuser
+$ git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
+$ docker-compose -f docker-compose.yml up -d --build && docker-compose -f docker-compose.yml exec webapp python manage.py createsuperuser
 # Create your local user and webapp will be available on --------> 127.0.0.1:4334
 ```
 
