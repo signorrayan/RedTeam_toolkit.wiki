@@ -12,10 +12,14 @@ please refer to the [contributing section](https://github.com/signorrayan/RedTea
 - #### Install Required packages:
 ```bash
 $ sudo add-apt-repository ppa:longsleep/golang-backports
-$ sudo apt update && sudo apt install python3-pip python3-venv python3-django golang-go postgresql postgresql-contrib nmap git openvpn freerdp2-x11 tigervnc-viewer 
+$ sudo apt update
+    && sudo apt install python3-pip python3-venv python3-django golang-go postgresql postgresql-contrib nmap git openvpn freerdp2-x11 tigervnc-viewer 
 $ git clone https://github.com/signorrayan/RedTeam_toolkit.git && cd RedTeam_toolkit
-$ go install github.com/hakluke/hakrawler@latest
-$ cp /home/$(whoami)/go/bin/hakrawler ./toolkit/scripts/webapp/
+$ go install github.com/lc/gau/v2/cmd/gau@latest \
+    && go install github.com/tomnomnom/waybackurls@latest\
+    && go install github.com/tomnomnom/qsreplace@latest\
+    && go install github.com/takshal/freq@latest
+    && cp /home/$(whoami)/go/bin/{gau,waybackurls,freq,qsreplace} ./toolkit/scripts/webapp/
 
 ```
 
